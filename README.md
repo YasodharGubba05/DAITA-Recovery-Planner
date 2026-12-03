@@ -115,15 +115,9 @@ FastAPI's interactive API documentation is available at [http://127.0.0.1:8000/d
 
 ---
 
-## 60-Second Demo Flow
 
-1. **Open the sample order:** Launches directly into the dashboard for synthetic order `OR-2048` (`Cotton T-shirts`, `10,000 units`, planned shipment `March 25`).
-2. **View the original timeline:** Inspect the 7 sequential milestones totaling 15 days (`Fabric procurement` → `Packing and shipment`).
-3. **Simulate a fabric delay:** Click **Simulate 3-Day Fabric Delay**. The backend recalculates all downstream dates, pushing shipment to `March 28` (`3 days late`) and highlighting affected milestones in red.
-4. **Explore recovery:** Click **Explore Recovery Plan** to apply 1 day of stitching overtime (`5 days` → `4 days`), pulling shipment back to `March 27` (`2 days late`, `1 day recovered`).
-5. **Compare outcomes:** Review the side-by-side table comparing **Original schedule**, **Delayed schedule**, and **Recovery schedule**, including illustrative overtime cost (configurable in the sidebar, defaulting to `$1,200/day`).
 
----
+
 
 ## Assumptions & Limitations
 
