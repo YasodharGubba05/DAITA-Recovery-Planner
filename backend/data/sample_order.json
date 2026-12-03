@@ -1,0 +1,81 @@
+{
+  "order_id": "OR-2048",
+  "product": "Cotton T-shirts",
+  "quantity": 10000,
+  "unit": "units",
+  "start_date": "2026-03-11",
+  "planned_shipment_date": "2026-03-25",
+  "elapsed_days": 1,
+  "is_synthetic": true,
+  "disclaimer": "Independent proof-of-concept using synthetic garment order data. Not an official DAITA product and does not integrate with DAITA systems.",
+  "recovery_config": {
+    "target_milestone_id": "stitching",
+    "default_recovery_days": 1,
+    "max_recovery_days": 2,
+    "default_overtime_cost_per_day": 1200.0,
+    "currency": "USD",
+    "cost_disclaimer": "Illustrative synthetic estimate based on configurable daily stitching overtime rate."
+  },
+  "delay_config": {
+    "target_milestone_id": "fabric-procurement",
+    "default_delay_days": 3
+  },
+  "milestones": [
+    {
+      "id": "fabric-procurement",
+      "sequence": 1,
+      "name": "Fabric procurement",
+      "department": "Sourcing",
+      "duration_days": 3,
+      "status": "in_progress"
+    },
+    {
+      "id": "fabric-inspection",
+      "sequence": 2,
+      "name": "Fabric inspection",
+      "department": "Quality",
+      "duration_days": 1,
+      "status": "pending"
+    },
+    {
+      "id": "cutting",
+      "sequence": 3,
+      "name": "Cutting",
+      "department": "Cutting Floor",
+      "duration_days": 2,
+      "status": "pending"
+    },
+    {
+      "id": "stitching",
+      "sequence": 4,
+      "name": "Stitching",
+      "department": "Sewing Line",
+      "duration_days": 5,
+      "status": "pending"
+    },
+    {
+      "id": "finishing",
+      "sequence": 5,
+      "name": "Finishing",
+      "department": "Finishing",
+      "duration_days": 2,
+      "status": "pending"
+    },
+    {
+      "id": "quality-inspection",
+      "sequence": 6,
+      "name": "Quality inspection",
+      "department": "QA",
+      "duration_days": 1,
+      "status": "pending"
+    },
+    {
+      "id": "packing-shipment",
+      "sequence": 7,
+      "name": "Packing and shipment",
+      "department": "Logistics",
+      "duration_days": 1,
+      "status": "pending"
+    }
+  ]
+}
